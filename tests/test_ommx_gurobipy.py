@@ -15,7 +15,7 @@ def test_solution_optimality():
         sense=Instance.MAXIMIZE,
     )
 
-    solution = OMMXGurobipyAdapter.solve(ommx_instance, diagnostics=None)
+    solution = OMMXGurobipyAdapter.solve(ommx_instance)
     assert solution.optimality == Optimality.Optimal
 
 
